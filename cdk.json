@@ -1,0 +1,26 @@
+{
+  "app": "python app.py",
+  "watch": {
+    "include": [
+      "**"
+    ],
+    "exclude": [
+      "README.md",
+      "cdk*.json",
+      "requirements.txt",
+      ".gitignore",
+      ".env",
+      ".venv",
+      "venv",
+      "node_modules"
+    ]
+  },
+  "context": {
+    "@aws-cdk/core:enableStackNameDuplicates": true,
+    "availability-zones:account=ACCOUNT_ID:region=REGION": [
+      "REGION-az1",
+      "REGION-az2",
+      "REGION-az3"
+    ]
+  }
+}
