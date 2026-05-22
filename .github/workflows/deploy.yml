@@ -1,4 +1,4 @@
-name: Deploy S3 Bucket via CDK
+name: Deploy S3 Bucket via CDK to AWS new
 
 on:
   push:
